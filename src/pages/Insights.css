@@ -1,0 +1,94 @@
+.insights-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.insights-header {
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.insight-card {
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.md-col-span-2 {
+  grid-column: span 1; /* Default for mobile */
+}
+
+@media (min-width: 768px) {
+  .md-col-span-2 {
+    grid-column: span 2;
+  }
+}
+
+.insight-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.insight-content h4 {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.insight-value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.insight-subtext {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.highlight-card {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-primary-hover));
+  color: white;
+  border: none;
+}
+
+.highlight-card .insight-icon {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.highlight-card h4 {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.highlight-card .insight-value {
+  color: white;
+}
+
+.highlight-card .insight-subtext, .highlight-card p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.h-full { height: 100%; }
